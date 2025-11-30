@@ -1,0 +1,634 @@
+{ "schemes": [
+  {
+    "id": "scheme_pmeg p",
+    "title": "Pradhan Mantri Employment Generation Programme (PMEGP)",
+    "miniParagraph": "PMEGP helps first-time entrepreneurs set up small enterprises, combining bank finance + government margin subsidy to reduce initial burden.",
+    "shortDescription": "Credit-linked subsidy scheme for new micro/small enterprises.",
+    "fullDescription": "Under PMEGP, eligible individuals or group entrepreneurs can start micro-enterprises in manufacturing/services. A portion of project cost is covered via government subsidy (margin money), and loan is provided by participating banks. Subsidy percentage varies for general vs reserved categories (SC/ST, women, rural, aspirational districts), reducing initial capital burden. Project proposals are assessed online and evaluated by banks along with implementing agencies like KVIC or DIC. Post-approval, loan + subsidy + project execution enable sustainable enterprise generation and employment.",
+    "category": "New Enterprise Setup",
+    "enterpriseCategory": ["Micro", "Small"],
+    "eligibility": [
+      "Applicant must be first-time entrepreneur (not availed similar subsidies previously)",
+      "Age 18 or above and must meet implementing agency criteria",
+      "Project cost and proposed activity within PMEGP notified sectors and cost limits"
+    ],
+    "documentsRequired": [
+      "Completed online application form / project proposal",
+      "Identity proof (Aadhaar / PAN)",
+      "Bank account & KYC documents",
+      "Project cost estimate & business plan",
+      "Caste/Category certificate (if applicable)",
+      "Any sector-specific NOC or registration if required"
+    ],
+    "interestRate": "As per bank’s MSME loan policy (post subsidy there is no fixed rate from govt)",
+    "maximumLoanAmount": "Project cost as per scheme limits, generally up to ₹50 lakh (manufacturing) or ₹20 lakh (services)",
+    "repaymentTenure": "As per bank loan norms, typically 3–7 years depending on activity",
+    "applyLink": "https://www.kviconline.gov.in/pmegpeportal/pmegphome/index.jsp",
+    "portalName": "PMEGP Portal (KVIC)",
+    "notes": [
+      "Margin subsidy is back-ended; subsidy benefit is released after project verification.",
+      "Subsidy percentage and ceiling vary depending on urban/rural location and beneficiary category."
+    ],
+    "lastUpdated": "2025-11-27"
+  },
+  {
+    "id": "scheme_mmf e",
+    "title": "PM Formalisation of Micro Food Processing Enterprises (PMFME)",
+    "miniParagraph": "PMFME provides financial, technical and marketing support to existing or new micro food processing units to aid formalisation, modernization, and market linkage.",
+    "shortDescription": "Support & subsidized credit for micro food processing enterprises.",
+    "fullDescription": "PMFME scheme aims to help small food processors gain access to formal credit, modern equipment, and marketing support. Beneficiaries get a credit-linked subsidy in notified ratio along with grant for technological up-gradation, packaging assistance and skill training. The scheme is targeted at individual or SHG units dealing in food processing, preservation, agro-processing, and allied activities. The combined support helps micro-units transform into formal enterprises, improving hygiene, quality, and market reach.",
+    "category": "Food Processing / Micro Enterprise Support",
+    "enterpriseCategory": ["Micro"],
+    "eligibility": [
+      "Individual / SHG / Partnership / FPO engaged in food processing activity notified under scheme",
+      "Proposed project meets cost eligibility and activity norms of PMFME",
+      "Application submitted through sanctioned implementing institutes / banks as per PMFME guidelines"
+    ],
+    "documentsRequired": [
+      "Business KYC and identity proof",
+      "Project proposal & cost estimate",
+      "Land lease / tenancy / ownership proof (if applicable)",
+      "Bank account & financial documents",
+      "SHG / Partnership agreement (if applicable)"
+    ],
+    "interestRate": "As per bank’s MSME loan policy (after subsidy benefit under PMFME)",
+    "maximumLoanAmount": "As per scheme norms (varies by project type & subsidy bracket)",
+    "repaymentTenure": "As per loan sanction terms by bank, typical 5-7 years",
+    "applyLink": "https://www.mofpi.gov.in/",
+    "portalName": "PMFME (Ministry of Food Processing Industries)",
+    "notes": [
+      "Subsidy & benefit eligibility depend on scheme cycles — check latest notification.",
+      "Beneficiaries must follow hygiene & quality compliance as per food safety norms."
+    ],
+    "lastUpdated": "2025-11-27"
+  },
+  {
+    "id": "scheme_msm e_zed",
+    "title": "MSME ZED Certification Scheme",
+    "miniParagraph": "ZED promotes Quality & Green Manufacturing — by supporting MSMEs to get certified for zero-defect, zero-effect production through process improvements and financial assistance.",
+    "shortDescription": "Certification & support for MSMEs achieving quality and green manufacturing standards.",
+    "fullDescription": "Under the ZED (Zero Defect Zero Effect) scheme, MSMEs are encouraged to upgrade their manufacturing processes to meet global quality and environmental standards. Certified units get official ZED certificates which improve their eligibility for government procurement, export orders, and financial benefits. The scheme includes training, audit support, and in some cases financial incentives/subsidies for improvements in infrastructure, technology and compliance.",
+    "category": "Quality & Green Certification",
+    "enterpriseCategory": ["Micro", "Small", "Medium"],
+    "eligibility": [
+      "Registered MSME unit engaged in manufacturing or relevant services",
+      "Willingness to adopt quality control, green production and environmental compliance",
+      "Capability to undergo audit and certification process"
+    ],
+    "documentsRequired": [
+      "Udyam/MSME registration certificate",
+      "Business identity & address proof",
+      "Existing production/process compliance documents",
+      "Financials & audit reports (if existing unit)"
+    ],
+    "interestRate": "",
+    "maximumLoanAmount": "",
+    "repaymentTenure": "",
+    "applyLink": "https://zed.msme.gov.in/",
+    "portalName": "MSME ZED Portal",
+    "notes": [
+      "ZED is a certification scheme, not a direct loan — benefits come in form of certification advantage, potential subsidies or procurement preference.",
+      "Certification fees and compliance responsibilities depend on enterprise size and scope."
+    ],
+    "lastUpdated": "2025-11-27"
+  },
+  {
+    "id": "scheme_lean_manufacturing",
+    "title": "Lean Manufacturing Competitiveness Scheme (LMCS)",
+    "miniParagraph": "LMCS helps MSMEs adopt lean & modern manufacturing practices, reduce waste, improve productivity and competitiveness via consultancy support and partial grant/loan benefits.",
+    "shortDescription": "Support scheme for MSMEs to adopt lean manufacturing processes & boost productivity.",
+    "fullDescription": "Lean Manufacturing Competitiveness Scheme (LMCS) is targeted at small and medium manufacturing units willing to upgrade processes, reduce waste and increase competitiveness. The scheme offers consultancy support for lean implementation, partial financial subsidy or loan assistance for process changes, and training for workforce. Certified lean units become more export- and market-ready due to enhanced quality, lower cost and better process management.",
+    "category": "Productivity & Process Improvement",
+    "enterpriseCategory": ["Small", "Medium"],
+    "eligibility": [
+      "Manufacturing MSME unit willing to undergo process & workflow audit",
+      "Unit should have minimum operational history as per scheme norms",
+      "Compliance with scheme guidelines for grant/loan support"
+    ],
+    "documentsRequired": [
+      "MSME / Udyam registration certificate",
+      "Business identification & address proof",
+      "Past production & financial records (if applicable)",
+      "Process audit reports / requirement documents"
+    ],
+    "interestRate": "",
+    "maximumLoanAmount": "",
+    "repaymentTenure": "",
+    "applyLink": "https://msme.gov.in/schemes",
+    "portalName": "MSME e-Portal Schemes",
+    "notes": [
+      "Support may be consultancy-based or subsidy/loan based depending on scheme cycle.",
+      "Focus is on process improvement rather than direct capital infusion; verify current scheme status before applying."
+    ],
+    "lastUpdated": "2025-11-27"
+  },
+  {
+    "id": "scheme_technology_upgradation",
+    "title": "Technology Upgradation / Credit Linked Capital Subsidy Scheme (CLCSS)",
+    "miniParagraph": "CLCSS helps MSMEs upgrade technology and purchase modern machinery via subsidised loans or capital subsidy, improving competitiveness and product quality.",
+    "shortDescription": "Subsidy/loan support scheme for technology upgradation of MSMEs.",
+    "fullDescription": "Under the CLCSS, eligible MSME units can receive financial assistance to upgrade technology, replace outdated machines, or install efficient production systems. The scheme either provides capital subsidy or subsidised loan via supporting financial institutions. Upgradation helps enterprises improve product quality, reduce production cost, and comply with environmental & quality norms. Ideal for small manufacturing units aiming for modernization or export-ready production.",
+    "category": "Technology & Equipment Upgrade",
+    "enterpriseCategory": ["Micro", "Small"],
+    "eligibility": [
+      "Registered MSME undertaking manufacturing",
+      "Unit proposes to upgrade existing machinery or install new equipment",
+      "Meets guidelines of scheme for subsidy / loan support"
+    ],
+    "documentsRequired": [
+      "MSME / Udyam registration certificate",
+      "Business identity & address proof",
+      "Proposal & machinery/equipment plan",
+      "Vendor quotations and technical specs",
+      "Financial statements / bank statements (if required)"
+    ],
+    "interestRate": "",
+    "maximumLoanAmount": "",
+    "repaymentTenure": "",
+    "applyLink": "https://msme.gov.in/schemes",
+    "portalName": "MSME e-Portal Schemes",
+    "notes": [
+      "Subsidy or loan depends on scheme version and regulatory status.",
+      "Beneficiary must comply with environmental and quality compliance norms if machinery relates to pollution control or export production."
+    ],
+    "lastUpdated": "2025-11-27"
+  },
+  {
+    "id": "scheme_export_incentive_pack",
+    "title": "MSME Export Promotion & Incentive Support Scheme",
+    "miniParagraph": "This scheme supports MSMEs aiming to export products by providing incentives, quality certification support, export facilitation, and financial/ logistic support through official export-promotion councils.",
+    "shortDescription": "Support package for MSME export readiness: certification, incentives, logistics & market linkage.",
+    "fullDescription": "The MSME Export Promotion & Incentive Support scheme assists small and medium enterprises in expanding to international markets. It offers benefits like export incentives, subsidies for quality certification, assistance with export documentation, bank-backed credit for export orders, and logistic support. Eligible enterprises may also get priority in export subsidy schemes and referral to export-promotion councils. The scheme aims to boost export capability of competitive MSMEs aiming for global markets.",
+    "category": "Export / Market Support",
+    "enterpriseCategory": ["Small", "Medium"],
+    "eligibility": [
+      "MSME unit registered under Udyam and eligible for export as per scheme norms",
+      "Compliance with quality & environment norms if exporting regulated goods",
+      "Valid export license and bank export-credit eligibility"
+    ],
+    "documentsRequired": [
+      "MSME registration / Udyam certificate",
+      "Export license / registration (if required)",
+      "Quality certifications and compliance documents",
+      "Order copy / purchase order for export contract",
+      "Bank export-credit application and KYC"
+    ],
+    "interestRate": "",
+    "maximumLoanAmount": "",
+    "repaymentTenure": "",
+    "applyLink": "https://msme.gov.in/schemes",
+    "portalName": "MSME e-Portal Schemes",
+    "notes": [
+      "Support benefits may include export subsidies, logistic assistance or financial backing depending on scheme cycle and policy.",
+      "Export incentives are subject to change as per Government trade/import-export guidelines."
+    ],
+    "lastUpdated": "2025-11-27"
+  },
+  {
+  "id": "scheme_zed_gold_silver",
+  "title": "MSME ZED – Silver & Gold Benefits Program",
+  "miniParagraph": "ZED Silver/Gold extends financial incentives to certified MSMEs for improving sustainability, product quality and export competitiveness. The higher the certification tier, the greater the benefit support.",
+  "shortDescription": "Financial benefits for MSMEs achieving high ZED certification levels.",
+  "fullDescription": "Under enhanced ZED, units certified for Silver or Gold tiers receive higher monetary and capacity-building support like subsidies on certification fees, technology adoption support, consulting for export-readiness and sustainability compliance. It boosts competitiveness and brand value especially for manufacturing enterprises aiming for public procurement or global markets.",
+  "category": "Quality & Competitiveness Enhancement",
+  "enterpriseCategory": ["Small", "Medium"],
+  "eligibility": [
+    "Must be an MSME registered under Udyam",
+    "Must undergo ZED certification and achieve Silver or Gold compliance",
+    "Must meet documentation and audit requirements"
+  ],
+  "documentsRequired": [
+    "Udyam registration certificate",
+    "Quality management records",
+    "Technical audit compliance reports",
+    "Business KYC & proof of operation"
+  ],
+  "applyLink": "https://zed.msme.gov.in/",
+  "portalName": "MSME ZED Portal",
+  "lastUpdated": "2025-11-27"
+},
+{
+  "id": "scheme_champion",
+  "title": "CHAMPIONS Portal Support",
+  "miniParagraph": "CHAMPIONS portal supports MSMEs in grievance redressal, technology adoption, financial access and capacity enhancement through integrated government support channels.",
+  "shortDescription": "Single window for MSME grievances & growth support.",
+  "fullDescription": "The CHAMPIONS portal acts as an integrated solution for MSMEs to register operational, financial or technical issues and obtain government support quickly. It connects MSMEs with policy interventions, credit facilitation, delayed payment redressal and technical guidance. It also helps fast-tracking high growth MSMEs.",
+  "category": "Support & Facilitation",
+  "enterpriseCategory": ["Micro", "Small", "Medium"],
+  "eligibility": [
+    "Registered MSME facing an issue related to operations, credit, technology or compliance"
+  ],
+  "documentsRequired": [
+    "Udyam registration number",
+    "Basic business documents depending on grievance nature"
+  ],
+  "applyLink": "https://champions.gov.in/",
+  "portalName": "MSME CHAMPIONS",
+  "lastUpdated": "2025-11-27"
+},
+{
+  "id": "scheme_sfurshti",
+  "title": "SFURTI Scheme (Cluster Development)",
+  "miniParagraph": "SFURTI supports traditional industries/artisan clusters by developing modern infrastructure, machinery, branding and market linkages for community enterprises.",
+  "shortDescription": "Cluster development scheme for traditional industries.",
+  "fullDescription": "SFURTI facilitates modernisation of traditional industries such as handicrafts, handlooms and village industries. It supports cluster formation, machinery purchase, branding, skill training and market access. The goal is to build sustainable income sources for artisan communities and small manufacturers under organised cluster institutions.",
+  "category": "Cluster Development / Community Business",
+  "enterpriseCategory": ["Micro", "Small"],
+  "eligibility": [
+    "Traditional industry producer groups, SHGs, artisan clusters",
+    "Cluster institution formation compliant with SFURTI guidelines"
+  ],
+  "documentsRequired": [
+    "Cluster formation proposal",
+    "Entity registration documents",
+    "Business & beneficiary documentation"
+  ],
+  "applyLink": "https://sfurti.msme.gov.in/",
+  "portalName": "SFURTI Portal",
+  "lastUpdated": "2025-11-27"
+},
+{
+  "id": "scheme_tread",
+  "title": "TREAD Scheme for Women Entrepreneurs",
+  "miniParagraph": "TREAD provides credit support, counseling and conduction assistance to women-owned micro and small enterprises through NGOs and institutions.",
+  "shortDescription": "Credit & training support for women-led MSMEs.",
+  "fullDescription": "The Trade Related Entrepreneurship Assistance and Development (TREAD) scheme helps women entrepreneurs access institutional credit through NGOs who provide credit guarantee and training support. It includes grants for training programs focused on business skills and livelihood improvement.",
+  "category": "Women Entrepreneurship Support",
+  "enterpriseCategory": ["Micro", "Small"],
+  "eligibility": [
+    "Women entrepreneur owning/starting a micro/small enterprise",
+    "Support routed through approved NGOs/institutions"
+  ],
+  "documentsRequired": [
+    "Identity & KYC documents",
+    "Proof of business ownership",
+    "Institution-linked proposal (via NGO)"
+  ],
+  "applyLink": "https://msme.gov.in/schemes",
+  "portalName": "Ministry of MSME Schemes",
+  "lastUpdated": "2025-11-27"
+},
+{
+  "id": "scheme_aspire",
+  "title": "ASPIRE Scheme",
+  "miniParagraph": "ASPIRE supports innovation-led entrepreneurship by establishing incubation and livelihood business incubation (LBI) centres targeting agro, rural and social enterprises.",
+  "shortDescription": "Incubation support for rural and agro-based innovations.",
+  "fullDescription": "The ASPIRE scheme helps create business incubators that nurture entrepreneurship in agriculture, food processing and rural livelihoods. Assistance includes capital grants for incubators, skill training, market linkage and enabling startups to scale sustainably while promoting employment.",
+  "category": "Innovation & Incubation",
+  "enterpriseCategory": ["Micro", "Small"],
+  "eligibility": [
+    "Startups/enterprises with rural or agro-focused business models",
+    "Working with approved incubator network"
+  ],
+  "documentsRequired": [
+    "Project proposal",
+    "KYC + Business registration (if existing)",
+    "Support letter from incubation centre"
+  ],
+  "applyLink": "https://aspire.msme.gov.in/",
+  "portalName": "ASPIRE Portal",
+  "lastUpdated": "2025-11-27"
+},
+{
+  "id": "scheme_credit_guarantee_trust",
+  "title": "Credit Guarantee Trust for Micro and Small Enterprises (CGTMSE)",
+  "miniParagraph": "Credit guarantee cover for collateral-free loans enabling first-generation entrepreneurs to access banks/NBFC loans.",
+  "shortDescription": "Government guarantee for banks providing MSME loans.",
+  "fullDescription": "CGTMSE does not give loans directly but assures banks/NBFCs that if an eligible MSME fails to repay, the government will bear majority of the loss. This helps entrepreneurs get collateral-free loans up to notified limits through normal banking process. Banks apply CGTMSE coverage on behalf of borrowers.",
+  "category": "Credit Guarantee",
+  "enterpriseCategory": ["Micro", "Small"],
+  "applyLink": "https://www.cgtmse.in/",
+  "portalName": "CGTMSE Portal",
+  "lastUpdated": "2025-11-27"
+},
+{
+  "id": "scheme_pmskills",
+  "title": "MSME Skill & Entrepreneurship Development Programs",
+  "miniParagraph": "Skill development, EDP and incubation support to existing and aspiring entrepreneurs under Ministry of MSME training network.",
+  "shortDescription": "Training + entrepreneurship support through MSME institutes.",
+  "fullDescription": "MSME DI & Technology Centres provide structured training in business management, digital adoption, manufacturing skills and entrepreneurship. Incubation programs help convert innovative ideas into enterprises.",
+  "category": "Training & Skill Support",
+  "enterpriseCategory": ["Micro", "Small", "Medium"],
+  "applyLink": "https://www.msmetc.in/",
+  "portalName": "MSME TC Portal",
+  "lastUpdated": "2025-11-27"
+},
+{
+  "id": "scheme_udelayed",
+  "title": "MSME Samadhaan – Delayed Payment Monitoring",
+  "miniParagraph": "Online platform enabling MSMEs to file delayed payment complaints against buyers including PSUs & large corporates.",
+  "shortDescription": "Resolve delayed payments under MSME Act.",
+  "fullDescription": "Samadhaan portal promotes timely payments to MSMEs by allowing them to lodge complaints if buyers delay payment beyond 45 days. District-level councils examine applications and can direct payment with interest as per MSME Act.",
+  "category": "Legal / Payment Protection",
+  "enterpriseCategory": ["Micro", "Small", "Medium"],
+  "applyLink": "https://samadhaan.msme.gov.in/",
+  "portalName": "MSME Samadhaan Portal",
+  "lastUpdated": "2025-11-27"
+},
+{
+  "id": "scheme_zerodefect_zeroeffect",
+  "title": "Zero Defect Zero Effect (ZED) Support – Green Manufacturing",
+  "miniParagraph": "This ZED sub-support encourages adoption of cleaner production methods, waste reduction, and environmental standards to improve green compliance.",
+  "shortDescription": "Environmental sustainability support for manufacturing MSMEs.",
+  "fullDescription": "This initiative under ZED helps MSMEs become eco-friendly by implementing clean technology, waste recycling and resource-efficient production practices. Financial aids may apply depending on the upgrade type and scheme cycle. It improves export acceptability and corporate procurement compliance.",
+  "category": "Environment & Sustainability",
+  "enterpriseCategory": ["Small", "Medium"],
+  "eligibility": [
+    "Manufacturing MSME with environmental upgradation plan",
+    "Adoption of notified clean technology standards"
+  ],
+  "documentsRequired": [
+    "Udyam Registration Document",
+    "Environmental compliance or audit papers"
+  ],
+  "applyLink": "https://zed.msme.gov.in/",
+  "lastUpdated": "2025-11-27"
+},
+{
+  "id": "scheme_ramp",
+  "title": "RAMP – MSME Competitiveness Program",
+  "miniParagraph": "RAMP enhances MSME productivity through lean adoption, tech upgrading, digital enablement, export competitiveness and cluster support.",
+  "shortDescription": "National competitiveness enhancement program for MSMEs.",
+  "fullDescription": "RAMP integrates multiple support areas including lean, branding, certification, e-commerce linkages, skill training, sustainability and export readiness. It is a multi-ministry initiative executed state-wide for broad MSME growth.",
+  "category": "Business Development & Competitiveness",
+  "enterpriseCategory": ["Micro", "Small", "Medium"],
+  "applyLink": "https://msme.gov.in",
+  "lastUpdated": "2025-11-27"
+},
+{
+  "id": "scheme_bio_tech",
+  "title": "Bio-Tech / Pharma Support for MSMEs",
+  "miniParagraph": "Biotech and pharma MSMEs get technology mentoring, certification support and capacity development for global compliance.",
+  "shortDescription": "Support for biotech/pharma MSMEs in quality & regulatory upgradation.",
+  "fullDescription": "This scheme helps biotech and pharma enterprises secure certifications (GMP/WHO), laboratory modernization, and incubation assistance. It improves competitiveness in regulated markets using government + PSU research tie-ups.",
+  "category": "Technology & Certification Support",
+  "enterpriseCategory": ["Small", "Medium"],
+  "applyLink": "https://www.birac.nic.in/",
+  "portalName": "BIRAC",
+  "lastUpdated": "2025-11-27"
+},
+{
+  "id": "scheme_mse_cd_pct",
+  "title": "MSE Cluster Development Program (MSE-CDP)",
+  "miniParagraph": "CDP supports common infrastructure, machinery and facility upgradation at cluster level for small manufacturing groups.",
+  "shortDescription": "Grant support for cluster-level facilities.",
+  "fullDescription": "The Cluster Development Programme funds shared facilities like testing labs, raw material banks, cold storage, common machinery hubs and logistics to improve productivity and reduce cost for member MSMEs.",
+  "category": "Cluster Infrastructure Development",
+  "enterpriseCategory": ["Small", "Medium"],
+  "applyLink": "https://cluster.msme.gov.in/",
+  "portalName": "MSME Cluster Portal",
+  "lastUpdated": "2025-11-27"
+},
+{
+  "id": "scheme_ipr",
+  "title": "MSME IPR Support (Patent / Trademark)",
+  "miniParagraph": "Financial support to reimburse patent/trademark/industrial design filing costs for MSMEs.",
+  "shortDescription": "IPR support for patents and branding.",
+  "fullDescription": "This scheme assists MSMEs in protecting intellectual property rights including patent filing, trademark registration, and industrial designs. Grants cover professional fees and govt charge reimbursements to boost innovation.",
+  "category": "Innovation Protection",
+  "enterpriseCategory": ["Micro", "Small", "Medium"],
+  "applyLink": "https://msme.gov.in",
+  "lastUpdated": "2025-11-27"
+},
+{
+  "id": "scheme_design_innovation",
+  "title": "Design Clinic Scheme",
+  "miniParagraph": "Expert design consultancy + grants to improve product design, branding and market appeal for MSMEs.",
+  "shortDescription": "Design and innovation grant support.",
+  "fullDescription": "This provides grants to hire professional designers for product improvement, packaging, UI/UX design or branding of manufactured items. It enhances usability and export competitiveness.",
+  "category": "Design & Innovation",
+  "enterpriseCategory": ["Micro", "Small"],
+  "applyLink": "https://design.msme.gov.in/",
+  "portalName": "Design Clinic Portal",
+  "lastUpdated": "2025-11-27"
+},
+{
+  "id": "scheme_digital_msme",
+  "title": "Digital MSME Initiative",
+  "miniParagraph": "Support for adoption of cloud-based solutions, ERP, digital payments and cyber-security tools.",
+  "shortDescription": "Financial + adoption support for digitalization.",
+  "fullDescription": "Digital MSME supports IT-based transformation including ERP, digital accounting, online sales, GST tools and cyber-security solutions. The scheme improves productivity and transparency.",
+  "category": "Digital Transformation",
+  "enterpriseCategory": ["Micro", "Small", "Medium"],
+  "applyLink": "https://msme.gov.in/schemes",
+  "lastUpdated": "2025-11-27"
+},
+{
+  "id": "scheme_technology_center",
+  "title": "Technology Centres Scheme (TCSP)",
+  "miniParagraph": "MSME tech centres provide prototyping, testing, R&D and advanced manufacturing support using high-end machinery.",
+  "shortDescription": "Industrial tech & skill enhancement support.",
+  "fullDescription": "TCSP provides training, prototyping and subcontract manufacturing services to MSMEs, especially engineering, automotive, plastics, defence and electrical sectors.",
+  "category": "Technology & Skill Training",
+  "enterpriseCategory": ["Small", "Medium"],
+  "applyLink": "https://www.msmetc.in/",
+  "portalName": "MSME Technology Centres",
+  "lastUpdated": "2025-11-27"
+},
+{
+  "id": "scheme_barcode",
+  "title": "Marketing Support Scheme – BarCode Registration Reimbursement",
+  "miniParagraph": "MSME products sold in retail/export markets must use GS1 barcoding. This scheme reimburses barcode registration expenses to eligible MSMEs.",
+  "shortDescription": "Financial reimbursement for GS1 barcode registration.",
+  "fullDescription": "Government encourages MSMEs to adopt standardized barcode systems for product traceability and global retail acceptance. Under this scheme, the cost of obtaining GS1 barcode registration is reimbursed to eligible enterprises after compliance verification.",
+  "category": "Marketing & Branding Support",
+  "enterpriseCategory": ["Micro", "Small"],
+  "eligibility": ["Registered MSME selling packaged retail products"],
+  "documentsRequired": [
+    "Udyam registration",
+    "Barcode registration invoice",
+    "Proof of product packaging"
+  ],
+  "applyLink": "https://msme.gov.in/schemes",
+  "lastUpdated": "2025-11-27"
+},
+{
+  "id": "scheme_international_fairs",
+  "title": "International Cooperation (IC) Scheme",
+  "miniParagraph": "Financial assistance for MSMEs to participate in international exhibitions, trade fairs and business delegation visits abroad.",
+  "shortDescription": "Export promotion reimbursement for international participation.",
+  "fullDescription": "The scheme provides airfare, stall rent and participation support for MSMEs joining global exhibitions or trade delegations. It helps MSMEs connect with foreign buyers and expand export business opportunities.",
+  "category": "Export Promotion",
+  "enterpriseCategory": ["Small", "Medium"],
+  "applyLink": "https://ic.msme.gov.in/",
+  "lastUpdated": "2025-11-27"
+},
+{
+  "id": "scheme_udh y am_asst",
+  "title": "Udyam Assist Platform",
+  "miniParagraph": "Supports informal micro-enterprises like small retailers to get recognized as MSMEs using bank/KVIC verified data even without GST.",
+  "shortDescription": "MSME registration assistance for informal units.",
+  "fullDescription": "Udyam Assist enables credit-linked MSME recognition for unregistered micro businesses such as local retail shops and roadside enterprises. It increases credit eligibility and access to MSME benefits.",
+  "category": "Registration & Compliance Support",
+  "enterpriseCategory": ["Micro"],
+  "applyLink": "https://udyamassist.msme.gov.in/",
+  "lastUpdated": "2025-11-27"
+},
+{
+  "id": "scheme_udyam_reg",
+  "title": "Udyam Registration – MSME Recognition",
+  "miniParagraph": "Mandatory government registration that identifies business as a Micro, Small or Medium enterprise for availing schemes and benefits.",
+  "shortDescription": "Official registration for MSMEs.",
+  "fullDescription": "Udyam Registration is a free and fully online recognition process based on PAN and Aadhaar. It enables MSMEs to apply for subsidies, credit guarantees, procurement support, delayed payment protection and more.",
+  "category": "Business Legal Identity",
+  "enterpriseCategory": ["Micro", "Small", "Medium"],
+  "documentsRequired": ["Aadhaar", "PAN", "Business details"],
+  "applyLink": "https://udyamregistration.gov.in/",
+  "lastUpdated": "2025-11-27"
+},
+{
+  "id": "scheme_tuf",
+  "title": "Credit Linked Subsidy for Technology Upgradation (TUFS – Textile MSMEs)",
+  "miniParagraph": "Subsidy & loan support for Textile MSMEs upgrading machinery, adopting eco-friendly production and boosting productivity.",
+  "shortDescription": "Technology upgradation in textile manufacturing.",
+  "fullDescription": "TUFS supports modernization through capital subsidies or interest reimbursement for textile sector machinery. Enhances quality, competitiveness and export-readiness for textile MSMEs.",
+  "category": "Textile Sector Support",
+  "enterpriseCategory": ["Small", "Medium"],
+  "applyLink": "https://texmin.nic.in/",
+  "lastUpdated": "2025-11-27"
+},
+{
+  "id": "scheme_mudra_refinance",
+  "title": "MUDRA Refinance Support for MFIs/NBFCs",
+  "miniParagraph": "Government supports micro-lenders through refinance assistance enabling them to provide Mudra loans to micro-enterprises.",
+  "shortDescription": "Indirect credit support for micro businesses through MFIs/NBFCs.",
+  "fullDescription": "While Mudra loans are issued by banks/MFIs to entrepreneurs, refinance ensures liquidity to lenders so that more micro units get funded under Shishu/Kishor/Tarun categories.",
+  "category": "Micro Credit Support",
+  "enterpriseCategory": ["Micro"],
+  "applyLink": "https://www.mudra.org.in/",
+  "lastUpdated": "2025-11-27"
+},
+{
+  "id": "scheme_credit_health",
+  "title": "Credit Health Improvement Advisory",
+  "miniParagraph": "Expert advisory to improve MSME credit profile for easier loan approvals and reduced interest burden.",
+  "shortDescription": "Financial diagnosis & loan-readiness support.",
+  "fullDescription": "Advisory helps MSMEs understand credit rating, reduce debt issues, improve compliance and adopt better financial discipline to qualify for lower-rate loans.",
+  "category": "Financial Advisory Support",
+  "enterpriseCategory": ["Small", "Medium"],
+  "applyLink": "https://msme.gov.in",
+  "lastUpdated": "2025-11-27"
+},
+{
+  "id": "scheme_msm e_samarth",
+  "title": "SAMARTH (Skill Empowerment Program)",
+  "miniParagraph": "Advanced skills training for MSME workforce enabling high-quality production and adoption of new technologies.",
+  "shortDescription": "Skilling & productivity enhancement program.",
+  "fullDescription": "SAMARTH conducts training in machine operations, digital tools, industry 4.0 and productivity methodologies improving workforce competency especially in manufacturing MSMEs.",
+  "category": "Skill Enhancement",
+  "enterpriseCategory": ["Small", "Medium"],
+  "applyLink": "https://msme.gov.in",
+  "lastUpdated": "2025-11-27"
+},
+{
+  "id": "scheme_energy_efficiency",
+  "title": "Energy Efficiency Scheme for MSMEs",
+  "miniParagraph": "Supports MSMEs to reduce energy cost through energy audits and implementation of energy-efficient technologies.",
+  "shortDescription": "Subsidy + audit support for energy-efficient upgrades.",
+  "fullDescription": "The scheme funds energy audits to identify electricity and power wastage in industrial units. Subsidy assistance is provided for adoption of energy-efficient machinery and clean technology upgrades, helping MSMEs reduce operational cost and improve sustainability.",
+  "category": "Energy & Cost Reduction",
+  "enterpriseCategory": ["Small", "Medium"],
+  "applyLink": "https://msme.gov.in/schemes",
+  "lastUpdated": "2025-11-27"
+},
+{
+  "id": "scheme_market_support",
+  "title": "Marketing Assistance Scheme",
+  "miniParagraph": "Financial support for MSMEs to participate in domestic trade fairs and exhibitions for marketing promotion.",
+  "shortDescription": "Domestic exhibition & branding support.",
+  "fullDescription": "The scheme reimburses stall rent, publicity material and branding cost when MSMEs participate in government-recognized exhibitions. It promotes domestic market expansion and product showcase.",
+  "category": "Market Promotion",
+  "enterpriseCategory": ["Micro", "Small"],
+  "applyLink": "https://msme.gov.in/schemes",
+  "lastUpdated": "2025-11-27"
+},
+{
+  "id": "scheme_pmrpy",
+  "title": "Pradhan Mantri Rojgar Protsahan Yojana (PMRPY)",
+  "miniParagraph": "Government pays part of employer’s EPF contribution encouraging formal job creation in MSMEs.",
+  "shortDescription": "Payroll subsidy for employment generation.",
+  "fullDescription": "PMRPY incentivizes MSMEs to hire new employees by reimbursing EPF employer contribution for eligible workers. Helps reduce wage-linked financial burden especially in early business scaling phases.",
+  "category": "Employment Support",
+  "enterpriseCategory": ["Small", "Medium"],
+  "applyLink": "https://www.epfindia.gov.in/",
+  "lastUpdated": "2025-11-27"
+},
+{
+  "id": "scheme_procurement",
+  "title": "Public Procurement Preference Scheme",
+  "miniParagraph": "Minimum procurement preference ensures government departments must buy a percentage of goods from MSMEs.",
+  "shortDescription": "Government purchase preference for MSME products.",
+  "fullDescription": "Registered MSMEs receive priority in government tenders including exemption from EMD and relaxed turnover/experience criteria depending on category. Maximizes MSME participation in PSU and Govt sourcing.",
+  "category": "Government Market Access",
+  "enterpriseCategory": ["Micro", "Small", "Medium"],
+  "applyLink": "https://eprocure.gov.in/",
+  "lastUpdated": "2025-11-27"
+},
+{
+  "id": "scheme_gem",
+  "title": "Government e-Marketplace (GeM) Support",
+  "miniParagraph": "Helps MSMEs onboard to the GeM portal for supplying products/services to government buyers.",
+  "shortDescription": "Digital procurement platform onboarding support.",
+  "fullDescription": "MSMEs receive training, onboarding support, catalog listing and bidding guidance for selling to government departments through the transparent GeM e-procurement platform.",
+  "category": "Digital Market Access",
+  "enterpriseCategory": ["Micro", "Small", "Medium"],
+  "applyLink": "https://gem.gov.in/",
+  "lastUpdated": "2025-11-27"
+},
+{
+  "id": "scheme_kv ic_support",
+  "title": "KVIC Support for Rural & Village Industries",
+  "miniParagraph": "Supports rural manufacturing units such as pottery, khadi, herbal products and handicrafts with finance + skill support.",
+  "shortDescription": "Finance + marketing support for rural MSMEs.",
+  "fullDescription": "KVIC provides funding access, design modernization, e-commerce support and skill training to khadi and village industry units enhancing livelihood and rural manufacturing.",
+  "category": "Rural MSME Development",
+  "enterpriseCategory": ["Micro"],
+  "applyLink": "https://kviconline.gov.in/",
+  "lastUpdated": "2025-11-27"
+},
+{
+  "id": "scheme_msecredit_card",
+  "title": "MSE Credit Card / Business Debit Solutions",
+  "miniParagraph": "Faster working capital digital cards for MSMEs to purchase raw material and pay vendors quickly.",
+  "shortDescription": "Cash-flow support through business cards.",
+  "fullDescription": "Banks offer MSE credit cards backed by MSME due diligence and credit limit, helping enterprises manage rolling working capital requirements efficiently.",
+  "category": "Flexible Credit Access",
+  "enterpriseCategory": ["Small"],
+  "applyLink": "https://msme.gov.in/schemes",
+  "lastUpdated": "2025-11-27"
+},
+{
+  "id": "scheme_incubation",
+  "title": "MSME Incubation Support",
+  "miniParagraph": "Financial assistance to startups for converting innovative ideas into prototypes and pilot products.",
+  "shortDescription": "Grant support to incubate new business models.",
+  "fullDescription": "The scheme funds ideation to commercialization activities including fabrication, testing, validation, and training under registered incubation centres of Ministry of MSME.",
+  "category": "Startup & Innovation",
+  "enterpriseCategory": ["Micro", "Small"],
+  "applyLink": "https://my.msme.gov.in/inc/",
+  "lastUpdated": "2025-11-27"
+},
+{
+  "id": "scheme_sez_access",
+  "title": "SEZ & Export House Facilitation",
+  "miniParagraph": "Handholding MSMEs to get vendor partnerships with SEZ units, promoting global market penetration.",
+  "shortDescription": "Support to enter global supply chains.",
+  "fullDescription": "Provides compliance, export standards, and procurement matching support between MSMEs and established SEZ units boosting global supply integration.",
+  "category": "Export Supply-Chain Support",
+  "enterpriseCategory": ["Small", "Medium"],
+  "applyLink": "https://sezindia.nic.in/",
+  "lastUpdated": "2025-11-27"
+},
+{
+  "id": "scheme_nsidc_training",
+  "title": "NSIC Training & Procurement Support",
+  "miniParagraph": "NSIC helps MSMEs participate in tenders with training, material support and raw material financing.",
+  "shortDescription": "Procurement & raw material support through NSIC.",
+  "fullDescription": "Training, tender marketing and raw material distribution assistance help MSMEs access national & PSU procurement opportunities increasing market access.",
+  "category": "Market Expansion",
+  "enterpriseCategory": ["Micro", "Small", "Medium"],
+  "applyLink": "https://www.nsic.co.in/",
+  "lastUpdated": "2025-11-27"
+}
+]
+}

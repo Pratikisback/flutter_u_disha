@@ -1,0 +1,476 @@
+{
+  "loans": [
+    {
+      "id": "loan_eclgs",
+      "title": "Emergency Credit Line Guarantee Scheme (ECLGS)",
+      "type": "Government Credit Guarantee",
+      "miniParagraph": "ECLGS was launched as an emergency support scheme to help existing MSME borrowers whose business was hit by COVID-related disruptions. Under this scheme, banks and NBFCs could give additional working capital or term loans backed by a 100% government guarantee through NCGTC. Although fresh sanctions under ECLGS have been closed, many MSMEs are still servicing these loans and can view details or clarifications through official portals.",
+      "shortDescription": "Government-backed additional credit line for existing MSME borrowers affected by COVID-19.",
+      "fullDescription": "The Emergency Credit Line Guarantee Scheme (ECLGS) was part of the Atma Nirbhar Bharat package. It provided 100% guarantee cover to banks and NBFCs for additional credit extended to eligible MSME borrowers and other businesses whose operations were impacted by the pandemic. The scheme allowed institutions to extend up to a fixed percentage of outstanding credit (subject to overall caps) as additional working capital or term loans. While new disbursements under ECLGS have ended, existing loans continue under their agreed repayment schedule.",
+      "category": "Working Capital / Term Loan Support",
+      "enterpriseCategory": ["Micro", "Small", "Medium"],
+      "eligibility": [
+        "Existing MSME or business borrower with outstanding loan(s) as on the cut-off date specified in ECLGS guidelines",
+        "Borrower classified as standard and not in default beyond the specified days past due at the time of sanction",
+        "Loans availed through banks, NBFCs or other eligible lending institutions notified under the scheme"
+      ],
+      "documentsRequired": [
+        "Existing loan sanction letter and account details",
+        "KYC documents (Aadhaar, PAN, business KYC as applicable)",
+        "Udyam registration or MSME registration (where applicable)",
+        "Recent financial statements and bank statements as required by the lending institution"
+      ],
+      "interestRate": "As per bank/NBFC, subject to caps notified under ECLGS guidelines",
+      "maximumLoanAmount": "Generally up to a fixed percentage of outstanding credit (subject to overall scheme limits)",
+      "repaymentTenure": "Typically up to 4–5 years including moratorium, depending on ECLGS version and lender",
+      "applyLink": "https://www.ncgtc.in/en/product-details/ECLGS/Emergency-Credit-Line-Guarantee-Scheme-%28ECLGS%29",
+      "portalName": "NCGTC / Ministry of Finance",
+      "notes": [
+        "Scheme is closed for fresh sanctions but information remains relevant for existing beneficiaries.",
+        "Exact terms depend on the specific ECLGS version (1.0, 2.0, 3.0, 4.0) and lender."
+      ],
+      "lastUpdated": "2025-11-27"
+    },
+    {
+      "id": "loan_cgtmse",
+      "title": "Credit Guarantee Fund Trust for Micro and Small Enterprises (CGTMSE)",
+      "type": "Government Credit Guarantee",
+      "miniParagraph": "CGTMSE is not a direct loan to MSMEs but a credit guarantee scheme that backs collateral-free loans given by banks and financial institutions to micro and small enterprises. When a bank gives a term loan or working capital facility to an eligible MSE without adequate collateral, CGTMSE can provide a guarantee cover, making it easier for the business to access formal credit.",
+      "shortDescription": "Credit guarantee cover for collateral-free loans to micro and small enterprises.",
+      "fullDescription": "The Credit Guarantee Fund Trust for Micro and Small Enterprises (CGTMSE) was set up by the Ministry of MSME and SIDBI to encourage banks to lend to micro and small enterprises without insisting on collateral security. Under the scheme, banks and financial institutions can obtain a guarantee cover for a significant portion of the loan amount. This reduces the lender’s risk and enables access to credit for first-generation entrepreneurs and small businesses that lack hard collateral. The guarantee is available for term loans and working capital facilities within notified limits.",
+      "category": "Credit Guarantee / Collateral-Free Loan Support",
+      "enterpriseCategory": ["Micro", "Small"],
+      "eligibility": [
+        "New or existing micro and small enterprises engaged in manufacturing or services (with notified exclusions)",
+        "Borrowers availing collateral-free term loan / working capital from a CGTMSE member lending institution",
+        "Loan amount and activity must fall within the limits and guidelines prescribed by CGTMSE"
+      ],
+      "documentsRequired": [
+        "Udyam registration or MSME classification proof",
+        "KYC of promoters and business",
+        "Business registration documents",
+        "Project report / business plan",
+        "Financial statements and bank statements as per lender’s norms"
+      ],
+      "interestRate": "As per lending bank’s MSME loan policy (CGTMSE covers guarantee, not rate)",
+      "maximumLoanAmount": "As per current scheme guidelines and bank policy (commonly up to ₹2 crore for guarantee coverage, subject to revision)",
+      "repaymentTenure": "Aligned with sanctioned term loan or working capital facility tenure",
+      "applyLink": "https://www.cgtmse.in/",
+      "portalName": "CGTMSE Official Portal",
+      "notes": [
+        "Application for CGTMSE cover is normally handled by the lending bank, not directly by the MSME.",
+        "Guarantee fee and annual service fee may apply as per CGTMSE guidelines."
+      ],
+      "lastUpdated": "2025-11-27"
+    },
+    {
+      "id": "loan_smile",
+      "title": "SIDBI SMILE (Make in India Soft Loan Fund for MSMEs)",
+      "type": "Government-Backed MSME Term Loan (via SIDBI)",
+      "miniParagraph": "SIDBI SMILE is aimed at providing soft-term loans to MSMEs to promote new projects and expansion under the ‘Make in India’ initiative. The scheme focuses on supporting smaller enterprises with relatively longer tenures and a mix of term loan plus soft funding to improve the project’s viability.",
+      "shortDescription": "Soft-term financial support from SIDBI for new and expansion MSME projects under Make in India.",
+      "fullDescription": "SIDBI’s SMILE scheme (SIDBI Make in India Soft Loan Fund for Micro Small and Medium Enterprises) supports MSMEs setting up new units or undertaking expansion, modernization and technology upgradation. The scheme typically combines a term loan with a soft loan component at relatively concessional terms to strengthen the debt-equity structure of the enterprise. Priority is often given to manufacturing and Make in India sectors. Exact availability, terms and ticket sizes are subject to SIDBI’s current product offerings and circulars.",
+      "category": "Term Loan / Project Finance",
+      "enterpriseCategory": ["Micro", "Small", "Medium"],
+      "eligibility": [
+        "Registered MSME unit (manufacturing or eligible services)",
+        "New projects or expansion / modernization plan with viable cash flows",
+        "Basic financial track record and promoter contribution as per SIDBI norms"
+      ],
+      "documentsRequired": [
+        "Udyam registration",
+        "KYC of promoters and enterprise",
+        "Detailed project report (DPR) or business plan",
+        "Past financial statements (if existing unit)",
+        "Bank statements and other documents as specified by SIDBI"
+      ],
+      "interestRate": "Soft loan component generally at concessional rates; exact ROI as per latest SIDBI circulars and credit profile",
+      "maximumLoanAmount": "Ticket size and soft loan proportion vary by project and scheme version",
+      "repaymentTenure": "Typically medium to long term (often up to 7–10 years, including moratorium), subject to project profile",
+      "applyLink": "https://www.sidbi.in/home-product",
+      "portalName": "SIDBI – MSME Products",
+      "notes": [
+        "SMILE parameters evolve over time; borrowers should confirm latest scheme details directly with SIDBI or its offices.",
+        "Availability may be region / sector specific depending on SIDBI’s current focus."
+      ],
+      "lastUpdated": "2025-11-27"
+    },
+    {
+      "id": "loan_vishwakarma",
+      "title": "PM Vishwakarma Scheme",
+      "type": "Government Credit + Skill Support",
+      "miniParagraph": "PM Vishwakarma is a Central Government scheme for traditional artisans and craftspeople from 18 specified trades. It provides recognition through a Vishwakarma certificate and ID card, skill upgradation, toolkit support, and collateral-free credit at a concessional interest rate, routed through banks.",
+      "shortDescription": "Integrated support for traditional artisans – ID, skill training, toolkits and concessional credit.",
+      "fullDescription": "The PM Vishwakarma scheme targets traditional artisans and craftspeople such as carpenters, blacksmiths, goldsmiths, barbers, washermen and others listed in the scheme guidelines. Beneficiaries receive formal recognition (ID and certificate), basic and advanced skill training, a toolkit incentive, and collateral-free credit in two tranches at a subsidised rate of interest. The scheme is implemented through multiple ministries with NSDC and banks as key partners. Applicants register through the PM Vishwakarma portal and are verified at local levels.",
+      "category": "Artisan Credit / Skill & Toolkit Support",
+      "enterpriseCategory": ["Micro"],
+      "eligibility": [
+        "Traditional artisan or craftsperson engaged in one of the trades notified under PM Vishwakarma",
+        "Age and nationality as per scheme guidelines (adult Indian citizen)",
+        "Not already a beneficiary of similar overlapping Central schemes for the same activity (as per rules)"
+      ],
+      "documentsRequired": [
+        "Identity proof (Aadhaar, etc.)",
+        "Basic artisan / trade-related proof where required by local authorities",
+        "Bank account details for DBT and loan",
+        "Mobile number linked with Aadhaar and other KYC as per bank norms"
+      ],
+      "interestRate": "Subsidised interest rate on collateral-free credit as per current scheme notification",
+      "maximumLoanAmount": "Credit typically extended in phases/tranches; limits notified in scheme documents",
+      "repaymentTenure": "Varies by loan tranche and bank norms, generally aligned with working capital needs of the trade",
+      "applyLink": "https://pmvishwakarma.gov.in/",
+      "portalName": "PM Vishwakarma Official Portal",
+      "notes": [
+        "Scheme also includes non-credit benefits like skill training and toolkits.",
+        "Exact loan amount and subsidy level depend on tranche and bank appraisal."
+      ],
+      "lastUpdated": "2025-11-27"
+    },
+    {
+      "id": "loan_mudra",
+      "title": "MUDRA Loan (Pradhan Mantri Mudra Yojana - PMMY)",
+      "type": "Government Credit via Banks/NBFCs",
+      "miniParagraph": "Pradhan Mantri Mudra Yojana (PMMY) provides collateral-free loans up to ₹20 lakh to non-corporate, non-farm micro and small businesses. Loans are classified as Shishu, Kishor and Tarun based on ticket size, and are extended through banks, NBFCs and MFIs, with MUDRA acting as a refinancing and development agency.",
+      "shortDescription": "Collateral-free micro and small business loans up to ₹20 lakh through banks and NBFCs.",
+      "fullDescription": "PMMY supports micro and small enterprises engaged in manufacturing, trading and services, including small vendors, shopkeepers, repair units, artisans, and similar small units. Loan products are categorised as Shishu (up to ₹50,000), Kishor (above ₹50,000 and up to ₹5 lakh), and Tarun (above ₹5 lakh and up to ₹20 lakh). The scheme encourages financial inclusion and self-employment by facilitating access to formal credit without heavy collateral. Borrowers apply directly to participating banks, NBFCs or MFIs.",
+      "category": "Micro / Small Business Loan",
+      "enterpriseCategory": ["Micro", "Small"],
+      "eligibility": [
+        "Non-farm, non-corporate micro or small business (manufacturing, trading or services)",
+        "New or existing unit requiring working capital or term loan within PMMY limits",
+        "Satisfying basic KYC and credit evaluation criteria of the lending institution"
+      ],
+      "documentsRequired": [
+        "KYC of applicant (Aadhaar, PAN, etc.)",
+        "Proof of business (registration/shop establishment certificate where applicable)",
+        "Bank statements and/or income proof as per lender norms",
+        "Udyam registration may be beneficial but is not mandatory in all cases"
+      ],
+      "interestRate": "As per individual bank/NBFC policy; generally market-linked MSME lending rates",
+      "maximumLoanAmount": "Up to ₹20 lakh (Shishu, Kishor, Tarun categories combined)",
+      "repaymentTenure": "Depends on nature of loan (term/working capital); typically from 3 to 5 years for term loans",
+      "applyLink": "https://www.mudra.org.in/",
+      "portalName": "MUDRA Official Website",
+      "notes": [
+        "Multiple banks also route PMMY applications through unified portals like JanSamarth or their own MSME loan pages.",
+        "Borrowers can approach any participating bank / NBFC branch for PMMY loans."
+      ],
+      "lastUpdated": "2025-11-27"
+    },
+    {
+      "id": "loan_pmegp",
+      "title": "Prime Minister's Employment Generation Programme (PMEGP)",
+      "type": "Subsidy-Linked Term Loan Scheme",
+      "miniParagraph": "PMEGP is a flagship credit-linked subsidy scheme to promote self-employment through new micro-enterprises in manufacturing and services. It combines bank finance with a government subsidy routed through agencies like KVIC, DICs and state institutions, especially encouraging rural and weaker-section entrepreneurs.",
+      "shortDescription": "Credit-linked subsidy scheme for setting up new micro-enterprises in manufacturing and services.",
+      "fullDescription": "Under PMEGP, eligible individuals and groups can set up new enterprises with a bank term loan and a margin subsidy provided by the government. The scheme offers higher subsidy percentages for special categories such as SC/ST, women, ex-servicemen and aspirational district beneficiaries. Projects up to the notified cost limits (higher for manufacturing than services) can be supported. Applications are submitted and tracked online through the PMEGP portal, and projects are appraised and financed by banks.",
+      "category": "Subsidy + Term Loan for New Units",
+      "enterpriseCategory": ["Micro", "Small"],
+      "eligibility": [
+        "First-time entrepreneur (no prior similar subsidy availed for the same activity)",
+        "Minimum 18 years of age",
+        "Project cost within PMEGP limits and in allowed sectors",
+        "Specific eligibility conditions differ by implementing agency and category (rural/urban, general/special)"
+      ],
+      "documentsRequired": [
+        "Online application and project report",
+        "KYC (Aadhaar, PAN, etc.)",
+        "Bank account details",
+        "Caste/category certificate where applicable",
+        "Any sector-specific registrations or NOCs required for the project type"
+      ],
+      "interestRate": "As per bank’s MSME term loan policy (subsidy reduces effective burden, not ROI directly)",
+      "maximumLoanAmount": "Project cost typically up to ₹50 lakh for manufacturing and ₹20 lakh for services (as per current guidelines)",
+      "repaymentTenure": "As per bank term loan norms for PMEGP projects, often 3–7 years depending on activity",
+      "applyLink": "https://www.kviconline.gov.in/pmegpeportal/pmegphome/index.jsp",
+      "portalName": "PMEGP Portal – KVIC",
+      "notes": [
+        "Portal availability and category-wise application windows may vary over time.",
+        "Subsidy is back-ended and subject to successful project implementation and lock-in conditions."
+      ],
+      "lastUpdated": "2025-11-27"
+    },
+    {
+      "id": "loan_aif",
+      "title": "Agriculture Infrastructure Fund (AIF)",
+      "type": "Long-Term Agri Infrastructure Finance",
+      "miniParagraph": "The Agriculture Infrastructure Fund is a financing facility for setting up post-harvest and community farming assets like warehouses, cold storages, processing units and hubs. MSMEs, FPOs, agri-entrepreneurs and other eligible entities can access medium to long-term loans with interest subvention and credit guarantee support on eligible projects.",
+      "shortDescription": "Interest-subsidised long-term loans for agriculture and post-harvest infrastructure.",
+      "fullDescription": "AIF supports investment in viable projects related to agriculture infrastructure, including primary processing and post-harvest facilities. Eligible beneficiaries include Farmer Producer Organisations (FPOs), Primary Agricultural Credit Societies, agri start-ups and MSMEs engaged in food processing and storage. The fund offers interest subvention up to a defined limit and credit guarantee for smaller loans. Projects are generally financed by banks/NBFCs, with benefits routed through the AIF framework.",
+      "category": "Agri / Food Infrastructure Finance",
+      "enterpriseCategory": ["Small", "Medium"],
+      "eligibility": [
+        "FPOs, cooperatives, agri-entrepreneurs, MSMEs, start-ups and other eligible entities specified in scheme guidelines",
+        "Projects focused on agriculture infrastructure such as warehouses, cold chain, processing units, primary collection centres, etc.",
+        "Compliance with AIF’s project appraisal norms and bank lending criteria"
+      ],
+      "documentsRequired": [
+        "Detailed project report (including cost, cash flow and technical details)",
+        "Land or asset ownership/lease proof as applicable",
+        "KYC of promoters and entity",
+        "Banking and financial documents as per lender norms"
+      ],
+      "interestRate": "Base MSME/agri term loan rate with interest subvention up to the notified cap on eligible portion",
+      "maximumLoanAmount": "Project-based; scheme prescribes limits for interest subvention and guarantee coverage per beneficiary",
+      "repaymentTenure": "Medium to long term, generally up to 7–10 years depending on project and lender",
+      "applyLink": "https://agriinfra.dac.gov.in/",
+      "portalName": "Agri Infra Portal – Ministry of Agriculture",
+      "notes": [
+        "Applications are typically routed through participating banks and NBFCs.",
+        "Beneficiaries should confirm current subvention limits and categories on the official portal."
+      ],
+      "lastUpdated": "2025-11-27"
+    },
+    {
+      "id": "loan_gift",
+      "title": "MSME GIFT (Green and Innovative Financial Technologies) Scheme",
+      "type": "Green Technology Support Scheme",
+      "miniParagraph": "The MSME GIFT scheme promotes adoption of clean and green technologies by MSMEs. It offers interest subvention on term loans taken for specified green technology interventions, helping reduce the effective cost of borrowing for enterprises investing in energy efficiency and cleaner production.",
+      "shortDescription": "Interest subvention support for MSMEs adopting approved green and clean technologies.",
+      "fullDescription": "MSME GIFT is aimed at encouraging micro, small and medium enterprises to invest in clean energy, pollution control, resource efficiency and environmentally friendly technologies. Under the scheme, eligible MSMEs can receive interest subvention (a reduction in effective interest rate) on term loans sanctioned for approved green interventions. The scheme works in coordination with participating banks and institutions and is time-bound for specific plan periods.",
+      "category": "Green Technology / Sustainability Finance",
+      "enterpriseCategory": ["Micro", "Small", "Medium"],
+      "eligibility": [
+        "Registered MSME under Udyam",
+        "Adopting or upgrading to an approved green / clean technology or process",
+        "Term loan from an eligible financial institution for the specified purpose"
+      ],
+      "documentsRequired": [
+        "Udyam registration certificate",
+        "Project plan describing green technology adoption",
+        "Vendor quotations / technical specifications for equipment",
+        "Loan sanction documents and standard KYC/financials as per lender norms"
+      ],
+      "interestRate": "Base term loan ROI as per bank; net effective rate reduced by interest subvention percentage under GIFT",
+      "maximumLoanAmount": "Interest subvention typically available on loan amounts up to a defined cap (e.g., around ₹2 crore) as per latest scheme documents",
+      "repaymentTenure": "Aligned with the underlying term loan tenure, which is usually medium term",
+      "applyLink": "https://green.msme.gov.in/msmeGiftScheme",
+      "portalName": "Green MSME Portal – GIFT Scheme",
+      "notes": [
+        "Scheme timelines and coverage are limited to specific financial years; always verify current status.",
+        "Often integrated with broader MSME sustainability initiatives under the RAMP/Green MSME framework."
+      ],
+      "lastUpdated": "2025-11-27"
+    },
+    {
+      "id": "loan_svanidhi",
+      "title": "PM SVANidhi (PM Street Vendor's AtmaNirbhar Nidhi)",
+      "type": "Micro Credit Scheme for Street Vendors",
+      "miniParagraph": "PM SVANidhi provides small-ticket, collateral-free working capital loans to urban street vendors. It enables vendors to restart or expand their vending activities, with incentives for digital transactions and timely repayment, and has been extended with higher loan tranches and additional benefits.",
+      "shortDescription": "Collateral-free micro working capital loans for urban street vendors.",
+      "fullDescription": "The PM SVANidhi scheme offers staged working capital loans (e.g., ₹10,000, ₹20,000 and ₹50,000 tranches) to eligible street vendors in urban areas. Beneficiaries who repay on time can access higher tranches and digital transaction incentives. The scheme supports urban livelihoods by bringing street vendors into the formal financial system. Implementation and application are done through a dedicated portal and participating banks, with verification by local bodies.",
+      "category": "Micro Working Capital Loan",
+      "enterpriseCategory": ["Micro"],
+      "eligibility": [
+        "Urban street vendor/hawker with valid vending certificate or recommendation from Urban Local Body",
+        "Engaged in vending before the cut-off date as per scheme guidelines",
+        "Satisfying basic KYC and bank norms"
+      ],
+      "documentsRequired": [
+        "Vendor ID card or certificate of vending / recommendation letter from ULB",
+        "Aadhaar and other KYC documents",
+        "Bank account details",
+        "Photograph and basic application form as per portal"
+      ],
+      "interestRate": "As per lending bank’s micro-credit rates; interest subsidy provided on timely repayment as per scheme rules",
+      "maximumLoanAmount": "Typically ₹10,000 in first tranche, with higher subsequent tranches (e.g., ₹20,000 and ₹50,000) on good repayment track record",
+      "repaymentTenure": "Generally up to 1 year per tranche, with conditions for next tranche eligibility",
+      "applyLink": "https://pmsvanidhi.mohua.gov.in/",
+      "portalName": "PM SVANidhi Portal – MoHUA",
+      "notes": [
+        "Scheme has been extended and revamped; latest features may include additional credit and card-based facilities.",
+        "Applications can often also be initiated through the UMANG app or Jansamarth integrations."
+      ],
+      "lastUpdated": "2025-11-27"
+    },
+    {
+      "id": "loan_speed",
+      "title": "SIDBI SPEED / Machinery and Equipment Finance",
+      "type": "MSME Machinery / Capex Loan via SIDBI",
+      "miniParagraph": "SIDBI provides specialised schemes such as SPEED or machinery loans to help MSMEs purchase new equipment and automate or modernise their plants. These schemes typically offer quicker appraisal, defined ticket sizes and structured repayment for capex needs.",
+      "shortDescription": "Term loans for MSMEs to purchase machinery and upgrade production capacity.",
+      "fullDescription": "Under various product names (such as SPEED or sector-specific machinery loans), SIDBI offers term loans to MSMEs for acquiring new machinery, balancing equipment, and automation solutions. The focus is on improving productivity, technology level and competitiveness. Eligibility usually requires a stable MSME with satisfactory financial performance. Loans are generally secured and may be combined with other government incentives or guarantees where applicable.",
+      "category": "Machinery / Capex Finance",
+      "enterpriseCategory": ["Small", "Medium"],
+      "eligibility": [
+        "Registered MSME unit with a track record of stable operations",
+        "Clear capex plan for purchase of new machinery, equipment or automation system",
+        "Financials and cash flows that support repayment as per SIDBI norms"
+      ],
+      "documentsRequired": [
+        "Udyam registration and business KYC",
+        "Vendor quotations for machinery/equipment",
+        "Past financial statements and bank statements",
+        "Project justification / cash flow projections"
+      ],
+      "interestRate": "As per SIDBI’s current MSME term loan rates and risk grading",
+      "maximumLoanAmount": "Project and rating based; typical SIDBI lakhs to multi-crore range depending on scheme",
+      "repaymentTenure": "Medium term, often 5–7 years with moratorium aligned to project completion",
+      "applyLink": "https://www.sidbi.in/machinery-loan",
+      "portalName": "SIDBI – Machinery Loan",
+      "notes": [
+        "Specific SPEED scheme features may vary; borrowers should confirm current products on SIDBI’s website.",
+        "In some cases, SIDBI loans can be combined with credit guarantees like CGTMSE for smaller borrowers."
+      ],
+      "lastUpdated": "2025-11-27"
+    },
+    {
+      "id": "bank_axis_business_24x7",
+      "title": "Axis Bank 24x7 Business Loans",
+      "type": "Bank Business Loan (Digital / Pre-Qualified)",
+      "miniParagraph": "Axis Bank’s 24x7 Business Loans offer quick, mostly pre-qualified working capital or term loan funding to select existing customers through digital channels. These are collateral-free facilities aimed at meeting short-term business needs with minimal documentation for eligible profiles.",
+      "shortDescription": "Digital, often pre-approved, collateral-free business loans for Axis Bank customers.",
+      "fullDescription": "24x7 Business Loans from Axis Bank are designed for existing customers who meet internal eligibility criteria. The product provides instant or near-instant access to funds through net banking or mobile app. Eligibility is generally based on banking history, turnover, and internal scoring. These loans can be used for business expansion, inventory purchase, or other legitimate business purposes, and are typically unsecured.",
+      "category": "Digital Working Capital / Term Loan",
+      "enterpriseCategory": ["Micro", "Small", "Medium"],
+      "eligibility": [
+        "Select Axis Bank customers with pre-qualified business loan offers",
+        "Sufficient business vintage and turnover as per Axis Bank’s criteria",
+        "Good internal credit profile and banking conduct"
+      ],
+      "documentsRequired": [
+        "Basic KYC (if not already updated with bank)",
+        "Bank statements and financials may be requested where required",
+        "Business proof for non-individual entities"
+      ],
+      "interestRate": "As per Axis Bank’s unsecured business loan pricing for the customer’s profile",
+      "maximumLoanAmount": "Varies by pre-approved limit and product variant",
+      "repaymentTenure": "Multiple tenure options, often up to a few years, depending on loan variant",
+      "applyLink": "https://www.axis.bank.in/loans/business-loan",
+      "portalName": "Axis Bank – Business Loan",
+      "notes": [
+        "This is a commercial bank product, not a government scheme.",
+        "Eligibility and limits are heavily dependent on existing relationship and internal scoring."
+      ],
+      "lastUpdated": "2025-11-27"
+    },
+    {
+      "id": "bank_axis_sme_plus",
+      "title": "Axis Bank SME Plus",
+      "type": "Bank SME Financing Programme",
+      "miniParagraph": "Axis Bank SME Plus is a structured programme for small and medium enterprises seeking working capital and term loans. It typically supports entities with established turnover and allows a mix of fund-based and non-fund-based facilities against collateral.",
+      "shortDescription": "Customised working capital and term loans for SMEs with established turnover.",
+      "fullDescription": "Under SME Plus, Axis Bank offers a combination of working capital finance, term loans and trade services to eligible SMEs. The programme focuses on entities with consistent turnover and acceptable financials. Collaterals such as property may be taken as security. The product allows flexibility in structuring limits across various facilities like cash credit, overdraft, LC/BG and term loans, tailored to the business’s cash flow.",
+      "category": "SME Working Capital and Term Loan",
+      "enterpriseCategory": ["Small", "Medium"],
+      "eligibility": [
+        "Small or medium enterprise with stable business operations and audited financials (where applicable)",
+        "Turnover and banking profile matching Axis SME Plus internal criteria",
+        "Adequate collateral and documentation for limits sought"
+      ],
+      "documentsRequired": [
+        "KYC for business and promoters",
+        "Audited financial statements for recent years",
+        "Business constitution documents (MOA/AOA, partnership deed, etc.)",
+        "GST and other registrations, as applicable",
+        "Details of collateral offered"
+      ],
+      "interestRate": "As per Axis Bank SME lending rates and risk assessment",
+      "maximumLoanAmount": "Publicly stated loan amounts can go up to around ₹10 crore for eligible enterprises",
+      "repaymentTenure": "Working capital limits are typically renewed annually; term loans may run several years depending on asset life",
+      "applyLink": "https://www.axis.bank.in/business-banking/sme/sme-plus",
+      "portalName": "Axis Bank – SME Plus",
+      "notes": [
+        "Purely a bank credit product; not itself a government subsidy or guarantee scheme.",
+        "Specific features and limits may change over time; always refer to Axis Bank’s current product page."
+      ],
+      "lastUpdated": "2025-11-27"
+    },
+    {
+      "id": "bank_axis_longterm_conduct",
+      "title": "Axis Bank Conduct-Based Long-Term Business Loan",
+      "type": "Bank Term Loan (Conduct-Based)",
+      "miniParagraph": "Certain Axis Bank term loan and overdraft products are offered primarily on the basis of banking conduct and transaction history, rather than only on collateral. These are suited to SMEs with strong account behaviour and regular inflows seeking longer-tenure funding.",
+      "shortDescription": "Longer-tenure loan or overdraft based on past banking track record and cash flows.",
+      "fullDescription": "Axis Bank provides conduct-based business loans/overdrafts where eligibility is driven largely by the customer’s transaction behaviour, credit score and turnover in existing accounts with the bank. Such products aim to simplify access to working capital or term funding for businesses that maintain good banking discipline. Security may be collateral-free for smaller tickets or partly secured for higher amounts, depending on the customer profile.",
+      "category": "Working Capital / Overdraft / Term Loan",
+      "enterpriseCategory": ["Micro", "Small"],
+      "eligibility": [
+        "Existing Axis Bank business customer with at least a few years of stable account operations",
+        "Healthy average balances and regular business credits in bank accounts",
+        "Acceptable external and internal credit profile"
+      ],
+      "documentsRequired": [
+        "KYC of business and promoters (if not fully updated)",
+        "Recent bank statements (including non-Axis accounts if requested)",
+        "Basic financial statements where required",
+        "Business registration and tax documents"
+      ],
+      "interestRate": "As per Axis Bank’s pricing grid for conduct-based business loans/overdrafts",
+      "maximumLoanAmount": "Limit is typically linked to turnover and average bank credits; exact ranges vary by product",
+      "repaymentTenure": "Overdrafts are usually reviewed annually; term loan tenure may range from 1–5 years or more depending on structure",
+      "applyLink": "https://www.axis.bank.in/business-banking/sme",
+      "portalName": "Axis Bank – SME Banking",
+      "notes": [
+        "This is not a single named scheme but represents conduct-based lending approach used in various Axis SME products.",
+        "Actual structure (OD vs term loan) and documentation vary per case."
+      ],
+      "lastUpdated": "2025-11-27"
+    },
+    {
+      "id": "bank_axis_self_employed_professionals",
+      "title": "Axis Bank Business Loan for Self-Employed Professionals",
+      "type": "Professional Business Loan (Unsecured)",
+      "miniParagraph": "Axis Bank offers specialised unsecured business loans for self-employed professionals such as doctors, engineers and consultants. These loans are meant to fund practice expansion, equipment purchase, clinic/office renovation and working capital needs without the need for collateral.",
+      "shortDescription": "Collateral-free business loan for self-employed professionals like doctors, CAs and consultants.",
+      "fullDescription": "Business Loans for Self-Employed Professionals from Axis Bank provide term funding to individuals engaged in professional services. Eligibility is usually assessed on the basis of qualification, years in practice, income levels, tax returns and banking behaviour. The loans are unsecured within specified limits and can be used for expanding professional setups, purchasing equipment, renovating offices or meeting other business-related expenditure.",
+      "category": "Unsecured Professional Loan",
+      "enterpriseCategory": ["Micro", "Small"],
+      "eligibility": [
+        "Self-employed professional (doctor, CA, engineer, consultant, etc.) meeting Axis’s list of eligible professions",
+        "Minimum years of continuous practice (e.g., 2–5 years as per role)",
+        "Minimum income and turnover benchmarks as per bank policy",
+        "Satisfactory credit history"
+      ],
+      "documentsRequired": [
+        "KYC documents for the individual",
+        "Qualification certificates / registration proof of profession",
+        "Income tax returns and financial statements for recent years",
+        "Bank statements",
+        "Business address proof"
+      ],
+      "interestRate": "As per Axis Bank’s unsecured professional loan rate card",
+      "maximumLoanAmount": "Bank publicly mentions ticket sizes up to several tens of lakhs for suitable profiles",
+      "repaymentTenure": "Typically up to 48 months or as specified by Axis Bank at the time of sanction",
+      "applyLink": "https://www.axis.bank.in/business-banking/small-business-banking/loans-for-self-employed-professionals",
+      "portalName": "Axis Bank – Loans for Self-Employed Professionals",
+      "notes": [
+        "Not a government scheme; purely a bank product aimed at professionals.",
+        "Exact limits and eligibility criteria differ across customer segments."
+      ],
+      "lastUpdated": "2025-11-27"
+    },
+    {
+      "id": "bank_idfc_small_business",
+      "title": "IDFC FIRST Bank Small Business / MSME Loan",
+      "type": "Bank Business Loan",
+      "miniParagraph": "IDFC FIRST Bank offers collateral-free and secured business loans designed for micro, small and medium enterprises. These loans can be used for working capital, business expansion, capital expenditure or consolidation of existing facilities, with flexible tenures and structured EMIs.",
+      "shortDescription": "Term loans and business finance for MSMEs from IDFC FIRST Bank.",
+      "fullDescription": "IDFC FIRST Bank’s business loan offerings cater to MSMEs that require funds for growth, inventory, equipment, shop/office fit-outs and other business purposes. Depending on the ticket size and risk profile, loans may be collateral-free (up to defined limits) or backed by security. The bank emphasises flexible repayment options and can extend tenures over several years for larger projects. Interest rates, processing fees and documentation requirements are determined by internal policy and the customer’s creditworthiness.",
+      "category": "MSME Business Loan",
+      "enterpriseCategory": ["Micro", "Small", "Medium"],
+      "eligibility": [
+        "Registered business entity or sole proprietorship with verifiable income and operations",
+        "Meets minimum turnover and business vintage requirements as per IDFC FIRST Bank norms",
+        "Acceptable credit history and banking profile"
+      ],
+      "documentsRequired": [
+        "KYC documents for promoters and entity",
+        "Business registration and tax documents",
+        "Bank statements for recent months",
+        "Financial statements and ITRs as required",
+        "Collateral documents where a secured structure is used"
+      ],
+      "interestRate": "Bank indicates rates starting from around 9–13% p.a. for eligible profiles (subject to change)",
+      "maximumLoanAmount": "Public sources indicate possible loan amounts up to several crore, depending on product and security",
+      "repaymentTenure": "Typically up to 4–5 years for unsecured loans and longer for secured structures, based on product",
+      "applyLink": "https://www.idfcfirst.bank.in/business-banking/loans/business-loan",
+      "portalName": "IDFC FIRST Bank – Business Loan",
+      "notes": [
+        "This is a commercial bank product, not a direct government scheme.",
+        "For exact eligibility and offers, businesses should use the official IDFC FIRST Bank website or visit a branch."
+      ],
+      "lastUpdated": "2025-11-27"
+    }
+  ]
+}
